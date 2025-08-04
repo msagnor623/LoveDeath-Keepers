@@ -16,3 +16,20 @@ body {
 #draftTable {
   width: 100% !important;
 }
+
+/* Shrink font and padding for smaller screens */
+@media (max-width: 768px) {
+  #draftTable th,
+  #draftTable td {
+    font-size: 0.75rem;
+    padding: 0.3rem;
+  }
+
+  .table-controls h2 {
+    font-size: 1.25rem;
+  }
+
+  .table-controls p {
+    font-size: 0.85rem;
+  }
+}
